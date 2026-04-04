@@ -78,7 +78,8 @@ These datasets are combined and analyzed to understand relationships between cos
 📁 agriculture-prediction
 │── agriculture_analysis.ipynb
 │── dataset/
-│── diagrams/
+│── high level diagram
+│── low level diagram
 │── report.pdf
 ```
 
