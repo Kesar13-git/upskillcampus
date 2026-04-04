@@ -6,7 +6,6 @@ This project focuses on analyzing and predicting agricultural crop production in
 
 Unlike basic implementations, this project integrates **multiple datasets** to perform comprehensive analysis and generate meaningful insights.
 
----
 
 ## 📊 Datasets Used
 
@@ -20,7 +19,7 @@ The project uses multiple CSV files including:
 
 These datasets are combined and analyzed to understand relationships between cost, yield, and production.
 
----
+
 
 ## ⚙️ Technologies Used
 
@@ -29,7 +28,7 @@ These datasets are combined and analyzed to understand relationships between cos
 * Matplotlib & Seaborn
 * Scikit-learn
 
----
+
 
 ## 🔍 Key Analysis Performed
 
@@ -39,14 +38,14 @@ These datasets are combined and analyzed to understand relationships between cos
 * Correlation analysis between cost, yield, and production
 * Crop-wise and state-wise insights
 
----
+
 
 ## 🤖 Machine Learning Models
 
 * Linear Regression
 * Random Forest Regressor
 
----
+
 
 ## 📈 Key Insights
 
@@ -54,7 +53,7 @@ These datasets are combined and analyzed to understand relationships between cos
 * Certain crops like Sugarcane show significantly higher yield
 * State-wise cost variations impact production
 
----
+
 
 ## 🧠 Key Learnings
 
@@ -63,7 +62,7 @@ These datasets are combined and analyzed to understand relationships between cos
 * Understanding feature relationships
 * Building ML models for prediction
 
----
+
 
 ## 🔮 Future Scope
 
@@ -71,7 +70,7 @@ These datasets are combined and analyzed to understand relationships between cos
 * Deploy using Streamlit
 * Build interactive dashboards
 
----
+
 
 ## 📂 Project Structure
 
@@ -83,14 +82,12 @@ These datasets are combined and analyzed to understand relationships between cos
 │── report.pdf
 ```
 
----
+
 
 ## 👩‍💻 Author
 
 **Kesar Manohar Deaulkar**
 
----
 
-## ⭐ Highlight
 
-This project demonstrates strong data analysis and machine learning skills, making it suitable for entry-level Data Analyst roles.
+
